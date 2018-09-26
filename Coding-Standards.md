@@ -16,10 +16,12 @@ In an effort to keep our sanity in check and our relationship intact, the follow
 
 # Coding Styles
 
-- Use indent 4, tab
+- Use indent 4, tab.
 
-- Use strict rules of languages (e.g. use semicolon for JS even if you can omit)
+- Use strict rules of languages (e.g. use semicolon for JS even if you can omit).
 
-- Keep your code clean, free of commented out unused codes and comments
+- Keep your code clean, free of commented out unused codes and comments.
 
 - Keep your code easy to read and understand, leave comment for any sections/functions that are not clear enough.
+
+- Keep styling consistent.
