@@ -12,6 +12,6 @@ Welcome to the employee-management-system wiki!
 
 - [UI Flow](https://drive.google.com/open?id=1_huPniEdRUfKNvaEDMU65SCU7eCcEtQi)
 
-- [UI Design](https://www.draw.io/#G1I03c52j5Gj_fRVasxsBaHjvh1eXosbBu)
+- [UI Design](https://drive.google.com/file/d/1I03c52j5Gj_fRVasxsBaHjvh1eXosbBu/view?usp=sharing)
 
 - [UML Diagram]()
